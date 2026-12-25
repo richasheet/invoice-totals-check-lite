@@ -172,8 +172,8 @@ Kit ($24)** adds the rest of the pipeline:
   text-layer PDF receipts and invoices into one normalised record set.
 - **Schedule C categorisation** (18 expense categories + 1099-NEC / 1099-INT
   income forms) with editable keyword rules and the 50% meals limit.
-- **Fuzzy duplicate detection** across vendor-name variants (same vendor + date
-  + amount), not only exact invoice numbers.
+- **Fuzzy duplicate detection** across vendor-name variants (same vendor + date + amount),
+  not only exact invoice numbers.
 - **Report export** — ledger, income, category summary, other currencies,
   Review Needed list and a markdown report, with a CSV formula-injection guard
   on every exported text cell.
