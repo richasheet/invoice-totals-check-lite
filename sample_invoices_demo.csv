@@ -1,0 +1,17 @@
+date,vendor,invoice_no,description,currency,subtotal,tax,total
+2026-01-05,Kestrel Office Supply,KOS-4101,Copy paper and toner,USD,120.00,9.60,129.60
+2026-01-09,Pinecrest Hosting,PH-2026-0117,Cloud hosting (January),USD,229.17,20.83,250.00
+2026-01-14,Harborline Print Co.,HP-5582,Business cards and flyers,USD,86.00,6.88,92.88
+2026-01-20,Tidewater Freight,TF-9021,Overnight courier - contract samples,USD,58.00,4.64,62.64
+2026-01-23,Copperleaf Cafe,CC-0413,Client lunch (2 people) - 3 lines taxed per line,USD,32.49,3.24,35.74
+2026-02-03,Brightfield Studio,BF-1180,Landing page design,USD,240.00,19.20,269.20
+2026-02-07,Pinecrest Hosting,PH-2026-0117,Cloud hosting (January) - card statement copy,USD,229.17,20.83,250.00
+2026-02-11,Vantage Telecom,VT-2210,Office internet (February),USD,69.00,5.52,74.52
+2026-02-18,Fjordline Conference Center,FJ-2026-118,Workshop venue (Oslo),EUR,480.00,0.00,480.00
+2026-03-02,Vantage Telecom,VT-2210,Office internet (March),USD,74.00,5.92,79.92
+2026-03-09,Dovetail Legal,DL-0207,Contract review (1 hr),USD,180.00,14.40,
+2026-03-12,Harborline Print Co.,CN-1002,Credit note - overprint,USD,"(24.00)",0.00,(24.00)
+2026-03-15,Kestrel Office Supply,KOS-4188,Shipping boxes,USD,44.00,3.52,47.52
+2026-03-18,=SUM(A2:A9) Adjustment,ADJ-0001,Memo imported from supplier portal,USD,15.00,1.20,16.20
+2026-03-19,+Quick Cash Couriers,QC-0099,Same-day envelope (receipt),USD,12.00,0.96,12.96
+2026-03-20,Alpenrose Design GmbH,AD-2214,Font licence,USD,39.00,0.00,€39.00
